@@ -1,0 +1,4 @@
+gradio
+replicate
+python-dotenv
+requests
